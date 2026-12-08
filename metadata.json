@@ -1,0 +1,6 @@
+{
+  "name": "PulseZero",
+  "description": "100% offline, zero-telemetry Android Digital Wellbeing and precision screen-time tracker powered by a deterministic UsageEvents state machine, Room archival, and Mindful Friction focus tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
